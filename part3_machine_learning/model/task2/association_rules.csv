@@ -1,0 +1,44 @@
+Antecedent,Consequent,Support,Confidence,Lift,Count
+time_period=Night AND weekday_type=Weekend AND weather_group=Severe/Low visibility,Low,0.013776956253850893,0.9239669421487603,3.6954123881405567,559
+time_period=Night AND weekday_type=Weekend,Low,0.06434996919285274,0.8963268108479231,3.5848654854760453,2611
+time_period=Night AND weekday_type=Weekend AND weather_group=Clear/Cloudy,Low,0.04342575477510782,0.8926038500506586,3.5699754771617025,1762
+time_period=Morning peak AND weekday_type=Weekday AND weather_group=Rain/Drizzle,Severe,0.013776956253850893,0.8666666666666667,3.467264839282193,559
+time_period=Night AND weather_group=Clear/Cloudy,Low,0.1418607516943931,0.857696319475488,3.4303625591639157,5756
+time_period=Night,Low,0.2140973505853358,0.8527535093746932,3.4105937548426,8687
+time_period=Night AND weather_group=Rain/Drizzle,Low,0.027110289587184228,0.8500772797527048,3.3998901553441097,1100
+time_period=Late evening AND weather_group=Rain/Drizzle,Medium,0.01858287122612446,0.8462401795735129,3.384543645756066,754
+time_period=Night AND weekday_type=Weekday AND weather_group=Clear/Cloudy,Low,0.09764633394947628,0.8429787234042553,3.3714994284995226,3962
+time_period=Night AND weekday_type=Weekday AND weather_group=Rain/Drizzle,Low,0.01983980283425755,0.8429319371727748,3.3713123066323645,805
+time_period=Night AND weather_group=Severe/Low visibility,Low,0.04512630930375847,0.8391384051329056,3.3561400481288954,1831
+time_period=Night AND weekday_type=Weekday,Low,0.1485890326555761,0.8349259105387066,3.3392921458953198,6029
+time_period=Late evening AND weekday_type=Weekday AND weather_group=Rain/Drizzle,Medium,0.013284041897720271,0.8343653250773994,3.3370500803366663,539
+time_period=Morning peak AND weekday_type=Weekday AND weather_group=Clear/Cloudy,Severe,0.060825631546518794,0.8270777479892761,3.3088818403337488,2468
+time_period=Late evening AND weekday_type=Weekday AND weather_group=Clear/Cloudy,Medium,0.07322242760320394,0.8255070853014727,3.3016214870485214,2971
+time_period=Late evening AND weekday_type=Weekend,Medium,0.03975354282193469,0.8246421267893661,3.2981620792980313,1613
+time_period=Late evening AND weather_group=Clear/Cloudy,Medium,0.10324091189155885,0.8246062992125984,3.298018786648712,4189
+time_period=Morning peak AND weekday_type=Weekday,Severe,0.09673444239063463,0.8235417540914813,3.2947354242025098,3925
+time_period=Late evening AND weekday_type=Weekend AND weather_group=Clear/Cloudy,Medium,0.030018484288354897,0.8224172856178258,3.289263811132901,1218
+time_period=Late evening,Medium,0.13882932840418977,0.8197031431897556,3.2784085790955477,5633
+time_period=Midday AND weekday_type=Weekend AND weather_group=Clear/Cloudy,High,0.043918669131238444,0.8189338235294118,3.2759775105694455,1782
+time_period=Late evening AND weekday_type=Weekday,Medium,0.09907578558225508,0.8177379983726607,3.27054896835591,4020
+time_period=Night AND weekday_type=Weekday AND weather_group=Severe/Low visibility,Low,0.031102895871842267,0.8058748403575989,3.2231021830960644,1262
+time_period=Midday AND weekday_type=Weekend,High,0.057399876771410965,0.8053250345781466,3.221538329686316,2329
+time_period=Morning peak AND weekday_type=Weekday AND weather_group=Severe/Low visibility,Severe,0.02213185459026494,0.7897977132805629,3.1597359708498165,898
+time_period=Late evening AND weather_group=Severe/Low visibility,Medium,0.017005545286506468,0.7658157602663707,3.0628856059938876,690
+time_period=Late evening AND weekday_type=Weekday AND weather_group=Severe/Low visibility,Medium,0.012569316081330868,0.7600596125186289,3.039863851941189,510
+time_period=Evening peak AND weekday_type=Weekend AND weather_group=Clear/Cloudy,High,0.027110289587184228,0.7580978635423845,3.0326156771401216,1100
+time_period=Evening peak AND weekday_type=Weekend,High,0.034799753542821936,0.7361835245046924,2.9449518393747307,1412
+time_period=Morning peak AND weather_group=Rain/Drizzle,Severe,0.013776956253850893,0.65,2.6004486294616447,559
+time_period=Morning peak AND weekday_type=Weekend AND weather_group=Clear/Cloudy,Medium,0.020061614294516326,0.6429699842022117,2.5715630467229906,814
+time_period=Morning peak AND weekday_type=Weekend,Medium,0.03024029574861368,0.6400625978090767,2.559934934066366,1227
+time_period=Midday AND weather_group=Severe/Low visibility,High,0.021959334565619222,0.6283497884344147,2.5135850010575154,891
+time_period=Midday AND weather_group=Rain/Drizzle,High,0.019346888478126927,0.6123244929797191,2.4494790794293704,785
+time_period=Midday AND weekday_type=Weekday AND weather_group=Severe/Low visibility,High,0.015526802218114602,0.601145038167939,2.4047579536295105,630
+time_period=Morning peak,Severe,0.09673444239063463,0.5873110878348047,2.349649712965608,3925
+time_period=Midday,High,0.14489217498459642,0.5822521541051797,2.3291808294210457,5879
+time_period=Morning peak AND weather_group=Clear/Cloudy,Severe,0.060825631546518794,0.5807058823529412,2.3232243321308017,2468
+time_period=Morning peak AND weather_group=Severe/Low visibility,Severe,0.02213185459026494,0.5708836617927527,2.283928670601552,898
+time_period=Midday AND weather_group=Clear/Cloudy,High,0.10358595194085028,0.5682033256725699,2.272981360461848,4203
+time_period=Midday AND weekday_type=Weekday AND weather_group=Rain/Drizzle,High,0.012298213185459027,0.5331196581196581,2.132636313536935,499
+time_period=Midday AND weekday_type=Weekday AND weather_group=Clear/Cloudy,Severe,0.06617375231053604,0.514269297069527,2.0574321365210073,2685
+time_period=Evening peak AND weekday_type=Weekday AND weather_group=Clear/Cloudy,Severe,0.0452248921749846,0.5097222222222222,2.0392406987444947,1835
