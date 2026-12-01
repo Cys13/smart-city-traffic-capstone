@@ -37,10 +37,19 @@ load all the .ipynb file to jupyter notebook and run
 
 ---use anaconda_prompt
 Acess mlflow
-1. go to project folder in cmd:cd C:\xxx\smart-city-traffic-capstone\part3_machine_learning\
+
+1. go to project folder in cmd:cd C:\xxx\smart-city-traffic-capstone\part3_machine_learning\mlflow
+---example C:\Users\Surface\Desktop\smart-city-traffic-capstone\part3_machine_learning\mlflow\
+```bash
+mlflow ui 
+```
+or
 ```bash
 mlflow ui --backend-store-uri sqlite:///C:/xxx/part3_machine_learning/mlflow/mlflow.db
 ```
+Access MLFlow via http://127.0.0.1:5000
+if cannot display experiment on the http link above
+check project folder is there any extra mlflow foder, delete the folder does not contain mlruns
 
 deployment for FastAPI
 1. go to project folder in cmd:cd C:\xxx\smart-city-traffic-capstone\part3_machine_learning\
