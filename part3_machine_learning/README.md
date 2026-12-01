@@ -1,6 +1,9 @@
 # Smart City Traffic Analytics - Part 3 (Machine Learning)
 
-This project develops an integrated AI solution to analyse traffic patterns, predict traffic volume, identify proxy traffic risk and recommend suitable travel periods. It combines supervised and unsupervised learning, neural networks, explainable AI, MLflow, deployment simulation and responsible AI. Random Forest is the strongest regression candidate based on the previously reported results, subject to verification against the final notebooks.
+This project develops an integrated AI solution to analyse traffic patterns, predict traffic volume, identify proxy traffic risk (documented proxy) and recommend suitable travel periods. It combines supervised and unsupervised learning, neural networks, explainable AI, MLflow, deployment simulation and responsible AI. Random Forest is the strongest regression candidate based on the previously reported results, subject to verification against the final notebooks.
+the 
+
+
 
 
 ---
@@ -30,4 +33,23 @@ part3_machine_learning/
 ## 2. How to run
 
 load all the .ipynb file to jupyter notebook and run  
+
+
+---use anaconda_prompt
+Acess mlflow
+1. go to project folder in cmd:cd C:\xxx\smart-city-traffic-capstone\part3_machine_learning\
+```bash
+mlflow ui --backend-store-uri sqlite:///C:/xxx/part3_machine_learning/mlflow/mlflow.db
+```
+
+deployment for FastAPI
+1. go to project folder in cmd:cd C:\xxx\smart-city-traffic-capstone\part3_machine_learning\
+```bash
+uvicorn deployment.app:app --host 127.0.0.1 --port 8000
+```
+Access FastAPI via http://127.0.0.1:8000/docs
+
+Select POST /predict → Try it out.
+
+Click Execute
 
